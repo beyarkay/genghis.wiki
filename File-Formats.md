@@ -43,14 +43,34 @@
 ######################
 ```
 
-## `bots/*/data.json`
+## `bots/<STUDENT_NUMBER>/data.json`
 * A JSON dictionary with 2 spaces for indentation. 
 * This should be identical to `vars/gamestate.json` except with the following removed: 
   * `self`
   * `commentary`
+  * Every bot in `bots` that is not the same as <STUDENT_NUMBER>
 * For example:
 ```
-
+{
+  "bots": {
+    "KNXBOY001": {
+      "student_number": "KNXBOY001",
+      "default_icon": "K",
+      "coins": {
+        "knxboy001": 0,
+        "mshstu001": 0
+      }
+    }
+  },
+  "ports": {
+    "1": "MSHSTU001"
+  },
+  "coin_map": {
+    "knxboy001": "k"
+  },
+  "start_time": "2020-04-06T16:50:01.998980",
+  "time_left": "1439:58",
+}
 ```
 
 
